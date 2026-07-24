@@ -13,7 +13,8 @@ Comprehensive step-by-step guide on data wrangling using pandas for beginners
 This repository and its accompanying Jupyter playbook are designed to teach the foundations of data cleaning, preprocessing, and munging. 
 
 Whether you are a fresher learning data basics or a mid-level professional automating pipelines, data wrangling is the foundation of all analytics and machine learning work.
-It is to be noted that this guide should not to be considered the one-stop guide for learning and understanding data wrangling. As entry level freshers and individuals with experience of a few years can learn quite a lot from this guide, one should always go through the official documentation of the packages and libraries used in any repository (reading and going throught the documentations is a good practice!). Anyways here's the documentation for pandas: ![Pandas User Guide](https://pandas.pydata.org/docs/user_guide/index.html#user-guide)
+It is to be noted that this guide should not to be considered the one-stop guide for learning and understanding data wrangling. As entry level freshers and individuals with experience of a few years can learn quite a lot from this guide, one should always go through the official documentation of the packages and libraries used in any repository (reading and going throught the documentations is a good practice!). Anyways here's the documentation for pandas:
+[Pandas user guide](https://pandas.pydata.org/docs/user_guide/index.html#user-guide)
 
 ---
 
